@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: var(--font-fraunces), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
+
+  --color-linen: #f7f4ee;
+  --color-ivory: #fbf9f5;
+  --color-sand: #eee8dc;
+  --color-hairline: #e4ddd0;
+  --color-pine: #1f3d32;
+  --color-pine-deep: #152b23;
+  --color-pine-soft: #2e5345;
+  --color-mist: #e5ece7;
+  --color-terracotta: #b86a42;
+  --color-terracotta-soft: #f5ebe4;
+  --color-ink: #18221e;
+  --color-ink-muted: #526059;
+  --color-ink-subtle: #78847e;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-linen);
+    color: var(--color-ink);
+  }
+
+  body {
+    background-color: var(--color-linen);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-editorial {
+    font-family: var(--font-serif);
+    letter-spacing: -0.02em;
+  }
+
+  ::selection {
+    background-color: #dce7e0;
+    color: #152b23;
+  }
+}
+
+/* Subtle horizontal scrollbar hiding for curated strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
